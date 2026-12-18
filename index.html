@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Canbus Media is the portfolio of Shahram Khatibi, combining automotive knowledge, digital design, and front-end development."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Canbus Media | Shahram Khatibi</title>
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <p class="logoName">canbus media</p>
+      </div>
+
+      <nav class="navMain" aria-label="Main navigation">
+        <ul class="navList">
+          <li><a href="#work" class="navLink">work</a></li>
+          <li><a href="#about" class="navLink">about</a></li>
+          <li><a href="#writing" class="navLink">writing</a></li>
+          <li>
+            <button
+              type="button"
+              class="navLink isAccent navButton"
+              id="openContactDialog"
+              aria-haspopup="dialog"
+            >
+              let's connect
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="heroImageDiv">
+          <img
+            class="heroImage"
+            src="assets/images/heroImage.png"
+            alt="Luxury electric vehicle"
+            fetchpriority="high"
+          />
+        </div>
+
+        <div class="heroContainer">
+          <div class="heroTelemetry">
+            <div class="telemetryLabelLeft">
+              <p class="telemetryTitle">independent perspective</p>
+              <p class="telemetryCaption">automotive knowledge. digital precision</p>
+            </div>
+
+            <div class="telemetryLabelRight">
+              <p>explore the intersection</p>
+            </div>
+          </div>
+          <div class="heroWrapper">
+            <div class="heroContent">
+              <div class="creatorName">
+                <div class="dash"></div>
+                <p class="labelName">shahram khatibi / automotive designer ui/ux</p>
+              </div>
+              <h1 id="hero-title">
+                automotive experience. <br />
+                digital craftsmanship.
+              </h1>
+              <div class="heroDescription">
+                <p>
+                  Creative Technologist, Web Designer, and Automotive
+                  Professional creating modern digital experiences for the next
+                  generation of automotive brands.
+                </p>
+                <div class="heroBtns">
+                  <a class="btnLeft" href="#work">view my work &rarr;</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="myStory" id="about" aria-labelledby="about-title">
+        <div class="myStoryWrapper">
+          <div class="labelHeader">
+            <div class="labelLeft">
+              <p>01 / The person behind the work</p>
+            </div>
+            <div class="labelRight">
+              <p>Mechanical mind. Creative instinct.</p>
+            </div>
+          </div>
+
+          <div class="myStoryInfo">
+            <article class="myStoryContent">
+              <div class="storyContentTitle">
+                <h2 id="about-title">from the workshop to the web</h2>
+                <h3>
+                  automotive technician’s mindset to the craft of digital
+                  experiences.
+                </h3>
+              </div>
+              <p>
+                My journey connects hands-on automotive knowledge with web
+                design and creative technology. Understanding how complex
+                systems work shapes how I approach interfaces: diagnose the
+                friction, find the signal, and make every detail purposeful.
+              </p>
+              <p>
+                Through Canbus Media, I’m developing a practice around front-end
+                development, Webflow, and thoughtful UX/UI. My goal is to
+                contribute to an automotive or mobility team building a more
+                intuitive, human future of transportation.
+              </p>
+            </article>
+            <img
+              class="myStoryImage"
+              src="assets/images/HandsOnKnowledge.png"
+              alt="Hands-on automotive diagnostic work"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="toolsUsed" aria-labelledby="tools-title">
+        <div class="toolsUsedWrapper">
+          <div class="toolsUsedHeader">
+            <div>
+              <p class="toolsUsedEyebrow">02 / capabilities</p>
+              <h2 id="tools-title">tools used</h2>
+            </div>
+            <p class="toolsUsedSubheading">
+              digital craftsmanship toolbox includes
+            </p>
+          </div>
+
+          <div class="toolsGrid" aria-label="Tools used">
+            <article class="toolCell toolCellDita">
+              <pre class="toolCode" aria-hidden="true"><code>&lt;topic id="tools"&gt;
+  &lt;title&gt;Tools Used&lt;/title&gt;
+  &lt;shortdesc&gt;
+    Digital craftsmanship
+    toolbox.
+  &lt;/shortdesc&gt;
+&lt;/topic&gt;</code></pre>
+              <span class="toolNumber">01</span>
+              <h3>XML/DITA</h3>
+            </article>
+            <article class="toolCell toolCellHtml">
+              <pre class="toolCode" aria-hidden="true"><code>&lt;section
+  class="tools"
+&gt;
+  &lt;h2&gt;
+    Tools Used
+  &lt;/h2&gt;
+&lt;/section&gt;</code></pre>
+              <span class="toolNumber">02</span>
+              <h3>HTML</h3>
+            </article>
+            <article class="toolCell toolCellCss">
+              <pre class="toolCode" aria-hidden="true"><code>.tools {
+  display: grid;
+  grid-template-columns:
+    repeat(3, 1fr);
+}</code></pre>
+              <span class="toolNumber">03</span>
+              <h3>CSS</h3>
+            </article>
+            <article class="toolCell toolCellJavaScript">
+              <pre class="toolCode" aria-hidden="true"><code>const tools = [
+  "HTML",
+  "CSS",
+  "JavaScript"
+];
+
+tools.forEach((tool) =&gt; {
+  console.log(tool);
+});</code></pre>
+              <span class="toolNumber">04</span>
+              <h3>JavaScript</h3>
+            </article>
+            <article class="toolCell toolCellWebflow">
+              <pre class="toolCode" aria-hidden="true"><code>Selector: .tools-grid
+Display: Grid
+Columns: 3
+Gap: 24px
+
+Class: tools-card
+Layout: Flex
+Direction: Column</code></pre>
+              <span class="toolNumber">05</span>
+              <h3>Webflow</h3>
+            </article>
+            <article class="toolCell toolCellFigma">
+              <svg
+                class="figmaSquares"
+                viewBox="0 0 180 180"
+                aria-hidden="true"
+              >
+                <rect x="35" y="22" width="92" height="92" />
+                <rect x="62" y="49" width="92" height="92" />
+                <rect x="89" y="76" width="92" height="92" />
+              </svg>
+              <span class="toolNumber">06</span>
+              <h3>Figma</h3>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="caseStudy" id="work" aria-labelledby="work-title">
+        <div class="caseStudyWrapper">
+          <div class="labelHeader">
+            <div class="labelLeft">
+              <p>03 / featured work</p>
+            </div>
+            <div class="labelRight">
+              <p>Clear steps. Practical detail.</p>
+            </div>
+          </div>
+          <div class="caseStudyHeader">
+            <div class="caseStudyHeaderLeft">
+              <h2 id="work-title">Technical writing with an automotive focus.</h2>
+            </div>
+            <div class="caseStudyHeaderRight">
+              <p>
+                Service procedures that turn complex automotive repair into
+                clear, step-by-step guidance.
+              </p>
+            </div>
+          </div>
+
+          <div class="caseStudyProjects" id="writing">
+            <article class="technicalProject">
+              <p class="technicalProjectType">Service procedure / 01</p>
+              <h3>Cylinder Head Cover Gasket Replacement</h3>
+              <p class="technicalProjectDescription">
+                A guide to replacing the cylinder head cover
+                gaskets on a Land Rover / Range Rover 4.0L (LP).
+              </p>
+              <div class="technicalProjectImageFrame">
+                <img
+                  class="technicalProjectImage"
+                  src="assets/images/cylinder-head-cover-gasket.png"
+                  alt="Screenshot of the cylinder head cover gasket procedure, showing the safe vehicle-raising step and the following repair steps"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="technicalProjectLinks">
+                <a
+                  class="technicalProjectLink"
+                  href="https://canbusmedia.github.io/2018-landrover-rangerover-Valve-Covers-dita/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View procedure <span aria-hidden="true">&rarr;</span>
+                </a>
+                <a
+                  class="technicalProjectLink"
+                  href="https://github.com/CanBusMedia/2018-landrover-rangerover-Valve-Covers-dita"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View XML/DITA source
+                  <span aria-hidden="true">&rarr;</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="technicalProject">
+              <p class="technicalProjectType">Service procedure / 02</p>
+              <h3>Rear Brake Pad Replacement</h3>
+              <p class="technicalProjectDescription">
+                Detailed instructions for removing and replacing the rear brake
+                pads across BMW E92 platforms.
+              </p>
+              <div class="technicalProjectImageFrame">
+                <img
+                  class="technicalProjectImage"
+                  src="assets/images/rear-brake-pad-replacement.png"
+                  alt="Illustrated step showing how to press the retaining spring arms inward and lift the inner clip away from the rear brake caliper"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="technicalProjectLinks">
+                <a
+                  class="technicalProjectLink"
+                  href="https://canbusmedia.github.io/BMW-Rear-Brake-PadsE92/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View procedure <span aria-hidden="true">&rarr;</span>
+                </a>
+                <a
+                  class="technicalProjectLink"
+                  href="https://github.com/CanBusMedia/BMW-Rear-Brake-PadsE92"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View XML/DITA source
+                  <span aria-hidden="true">&rarr;</span>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer id="contact" aria-label="Contact">
+      <p>available for automotive and digital design collaborations</p>
+    </footer>
+
+    <dialog
+      class="contactDialog"
+      id="contactDialog"
+      aria-labelledby="contactDialogTitle"
+    >
+      <div class="contactDialogCard">
+        <form method="dialog">
+          <button
+            type="submit"
+            class="contactDialogClose"
+            aria-label="Close contact popup"
+          >
+            &times;
+          </button>
+        </form>
+
+        <p class="contactDialogEyebrow">Let's connect</p>
+        <h2 id="contactDialogTitle">Shahram Khatibi</h2>
+        <p class="contactDialogIntro">
+          Automotive knowledge, digital precision, and creative technology.
+        </p>
+
+        <div class="contactDialogDetails">
+          <p class="contactDialogLabel">Email</p>
+          <a href="mailto:sh.khatibi22@gmail.com"
+            >sh.khatibi22@gmail.com</a
+          >
+        </div>
+
+        <div class="contactDialogTools">
+          <p class="contactDialogLabel">Tools I use</p>
+          <ul aria-label="Tools used">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>XML/DITA</li>
+            <li>Webflow</li>
+            <li>Figma</li>
+          </ul>
+        </div>
+      </div>
+    </dialog>
+
+    <script src="gsap.js"></script>
+  </body>
+</html>
